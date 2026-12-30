@@ -13,8 +13,6 @@ Product design, user research, design systems, and prototyping — turning messy
 ## Selected work
 
 - **Neybad Crowd** — crowdfunding platform case study
-- **Jabama** — travel booking product design
-- **Atrina** — gold and currency trading platform
 - **Spotify Redesign** — music streaming study
 - **3D desk portfolio** — a retro workspace you can explore
 
