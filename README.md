@@ -20,6 +20,6 @@ Currently exploring AI-assisted design and building.
 
 Open to work. Closed to boring products.
 
-[Portfolio](https://mehrshad-khalili.vercel.app/) · [Instagram](https://www.instagram.com/mehrshadiioow/)
+[Portfolio](https://mehrshad-khalili.vercel.app/) · [Instagram](https://www.instagram.com/mehrshad.makes/)
 
 28.9234° N, 50.8203° E
